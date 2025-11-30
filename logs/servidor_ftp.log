@@ -1,0 +1,352 @@
+[I 2025-11-29 03:18:24] concurrency model: async
+[I 2025-11-29 03:18:24] masquerade (NAT) address: None
+[I 2025-11-29 03:18:24] passive ports: None
+[I 2025-11-29 03:18:24] >>> starting FTP server on 0.0.0.0:2121, pid=1045391 <<<
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[] FTP session opened (connect)
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397324.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397324.ber 250
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397334.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397334.ber 250
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397344.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397344.ber 250
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397406.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397406.ber 250
+[I 2025-11-29 03:18:26] 127.0.0.1:41844-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[] FTP session opened (connect)
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397416.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397416.ber 250
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397426.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397426.ber 250
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397436.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397436.ber 250
+[I 2025-11-29 03:19:03] 127.0.0.1:50198-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[] FTP session opened (connect)
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397446.ber completed=1 bytes=6980 seconds=0.002
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397446.ber 250
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397456.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397456.ber 250
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397466.ber completed=1 bytes=6980 seconds=0.002
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397466.ber 250
+[I 2025-11-29 03:19:33] 127.0.0.1:59166-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[] FTP session opened (connect)
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397476.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397476.ber 250
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397486.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397486.ber 250
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397496.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397496.ber 250
+[I 2025-11-29 03:20:03] 127.0.0.1:56530-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[] FTP session opened (connect)
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397506.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397506.ber 250
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397516.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397516.ber 250
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397526.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397526.ber 250
+[I 2025-11-29 03:20:33] 127.0.0.1:36666-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[] FTP session opened (connect)
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397536.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397536.ber 250
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397546.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397546.ber 250
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397556.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397556.ber 250
+[I 2025-11-29 03:21:03] 127.0.0.1:37616-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[] FTP session opened (connect)
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397566.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397566.ber 250
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397576.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397576.ber 250
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397587.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397587.ber 250
+[I 2025-11-29 03:21:33] 127.0.0.1:41174-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[] FTP session opened (connect)
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397597.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397597.ber 250
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397607.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397607.ber 250
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397617.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397617.ber 250
+[I 2025-11-29 03:22:03] 127.0.0.1:55248-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[] FTP session opened (connect)
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397627.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397627.ber 250
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397637.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397637.ber 250
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397647.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397647.ber 250
+[I 2025-11-29 03:22:33] 127.0.0.1:46422-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[] FTP session opened (connect)
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397657.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397657.ber 250
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397667.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397667.ber 250
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397677.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397677.ber 250
+[I 2025-11-29 03:23:03] 127.0.0.1:37502-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:23:33] 127.0.0.1:48104-[] FTP session opened (connect)
+[I 2025-11-29 03:23:33] 127.0.0.1:48104-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:23:33] 127.0.0.1:48104-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397707.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:23:33] 127.0.0.1:48104-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397707.ber 250
+[I 2025-11-29 03:23:33] 127.0.0.1:48104-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[] FTP session opened (connect)
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397717.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397717.ber 250
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397727.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397727.ber 250
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397737.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397737.ber 250
+[I 2025-11-29 03:24:03] 127.0.0.1:41798-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[] FTP session opened (connect)
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397747.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397747.ber 250
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397757.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397757.ber 250
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397767.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397767.ber 250
+[I 2025-11-29 03:24:33] 127.0.0.1:54304-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[] FTP session opened (connect)
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397777.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397777.ber 250
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397788.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397788.ber 250
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397798.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397798.ber 250
+[I 2025-11-29 03:25:03] 127.0.0.1:36152-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[] FTP session opened (connect)
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397808.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397808.ber 250
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397818.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397818.ber 250
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397828.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397828.ber 250
+[I 2025-11-29 03:25:33] 127.0.0.1:46844-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[] FTP session opened (connect)
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397838.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397838.ber 250
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397848.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397848.ber 250
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397858.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397858.ber 250
+[I 2025-11-29 03:26:03] 127.0.0.1:55794-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[] FTP session opened (connect)
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397868.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397868.ber 250
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397878.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397878.ber 250
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397888.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397888.ber 250
+[I 2025-11-29 03:26:33] 127.0.0.1:52790-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[] FTP session opened (connect)
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397898.ber completed=1 bytes=6980 seconds=0.002
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397898.ber 250
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397908.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397908.ber 250
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397918.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397918.ber 250
+[I 2025-11-29 03:27:03] 127.0.0.1:36236-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[] FTP session opened (connect)
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397928.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397928.ber 250
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397938.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397938.ber 250
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397948.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397948.ber 250
+[I 2025-11-29 03:27:33] 127.0.0.1:41658-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[] FTP session opened (connect)
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397958.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397958.ber 250
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397968.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397968.ber 250
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397978.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764397978.ber 250
+[I 2025-11-29 03:28:03] 127.0.0.1:45068-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:28:33] 127.0.0.1:60836-[] FTP session opened (connect)
+[I 2025-11-29 03:28:33] 127.0.0.1:60836-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:28:33] 127.0.0.1:60836-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398009.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:28:33] 127.0.0.1:60836-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398009.ber 250
+[I 2025-11-29 03:28:33] 127.0.0.1:60836-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[] FTP session opened (connect)
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398019.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398019.ber 250
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398029.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398029.ber 250
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398039.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398039.ber 250
+[I 2025-11-29 03:29:03] 127.0.0.1:37898-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[] FTP session opened (connect)
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398049.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398049.ber 250
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398059.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398059.ber 250
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398069.ber completed=1 bytes=6980 seconds=0.002
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398069.ber 250
+[I 2025-11-29 03:29:33] 127.0.0.1:35936-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[] FTP session opened (connect)
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398079.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398079.ber 250
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398089.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398089.ber 250
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398099.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398099.ber 250
+[I 2025-11-29 03:30:03] 127.0.0.1:55600-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[] FTP session opened (connect)
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398109.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398109.ber 250
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398119.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398119.ber 250
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398129.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398129.ber 250
+[I 2025-11-29 03:30:33] 127.0.0.1:53978-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[] FTP session opened (connect)
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398139.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398139.ber 250
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398149.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398149.ber 250
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398159.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398159.ber 250
+[I 2025-11-29 03:31:03] 127.0.0.1:34320-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[] FTP session opened (connect)
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398169.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398169.ber 250
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398179.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398179.ber 250
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398190.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398190.ber 250
+[I 2025-11-29 03:31:33] 127.0.0.1:52652-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[] FTP session opened (connect)
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398200.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398200.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398210.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398210.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398220.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398220.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398230.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398230.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398240.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398240.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398250.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398250.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398260.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398260.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398270.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398270.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398280.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398280.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398290.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398290.ber 250
+[I 2025-11-29 03:33:12] 127.0.0.1:55240-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:33:42] 127.0.0.1:46918-[] FTP session opened (connect)
+[I 2025-11-29 03:33:42] 127.0.0.1:46918-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:33:42] 127.0.0.1:46918-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398310.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:33:42] 127.0.0.1:46918-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398310.ber 250
+[I 2025-11-29 03:33:42] 127.0.0.1:46918-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398320.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:33:42] 127.0.0.1:46918-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398320.ber 250
+[I 2025-11-29 03:33:42] 127.0.0.1:46918-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[] FTP session opened (connect)
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398330.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398330.ber 250
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398340.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398340.ber 250
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398350.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398350.ber 250
+[I 2025-11-29 03:34:12] 127.0.0.1:43070-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[] FTP session opened (connect)
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398360.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398360.ber 250
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398370.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398370.ber 250
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398380.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398380.ber 250
+[I 2025-11-29 03:34:42] 127.0.0.1:36862-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[] FTP session opened (connect)
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398391.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398391.ber 250
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398401.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398401.ber 250
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398411.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398411.ber 250
+[I 2025-11-29 03:35:12] 127.0.0.1:46190-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[] FTP session opened (connect)
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398421.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398421.ber 250
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398431.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398431.ber 250
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398441.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398441.ber 250
+[I 2025-11-29 03:35:42] 127.0.0.1:33332-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[] FTP session opened (connect)
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398451.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398451.ber 250
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398461.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398461.ber 250
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398471.ber completed=1 bytes=6980 seconds=0.001
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398471.ber 250
+[I 2025-11-29 03:36:12] 127.0.0.1:53352-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[] FTP session opened (connect)
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398481.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398481.ber 250
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398491.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398491.ber 250
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398501.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398501.ber 250
+[I 2025-11-29 03:36:42] 127.0.0.1:60436-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[] FTP session opened (connect)
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398511.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398511.ber 250
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398521.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398521.ber 250
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398531.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398531.ber 250
+[I 2025-11-29 03:37:12] 127.0.0.1:34136-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[] FTP session opened (connect)
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398541.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398541.ber 250
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398551.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398551.ber 250
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398561.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398561.ber 250
+[I 2025-11-29 03:37:42] 127.0.0.1:51228-[admin] FTP session closed (disconnect).
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[] FTP session opened (connect)
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] USER 'admin' logged in.
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398571.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398571.ber 250
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398581.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398581.ber 250
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] RETR /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398592.ber completed=1 bytes=6980 seconds=0.0
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] DELE /home/igoralves/Tracevia/ftp/ftp_root/usr/tdc/ntcip/data/1-1764398592.ber 250
+[I 2025-11-29 03:38:12] 127.0.0.1:48346-[admin] FTP session closed (disconnect).
